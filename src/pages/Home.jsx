@@ -12,7 +12,7 @@ function Home() {
       {/* Hero Section - Image Left, Content Right */}
       <section className="bg-cream-light py-12 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
             {/* Image */}
             <div className="order-2 lg:order-1">
               <img
@@ -23,21 +23,22 @@ function Home() {
             </div>
 
             {/* Content */}
-            <div className="order-1 lg:order-2 text-center lg:text-left">
-              <h2 className="text-4xl md:text-5xl font-heading italic text-brown mb-6">
+            <div className="order-1 lg:order-2 text-center lg:text-left space-y-8">
+              <h2 className="text-4xl md:text-5xl font-heading italic text-taupe font-light">
                 Holistic Nutritional Therapist
               </h2>
-              <p className="text-xl md:text-2xl italic font-heading text-taupe mb-8">
-                ~weaving together food, herbs and lifestyle to understand health~
-              </p>
-              <Button
-                href="https://setmore.com/bookingpage/seedtobloomnutrition"
-                variant="primary"
-                size="lg"
-              >
-                Book Free Discovery Call
-              </Button>
+              {/* Optional decorative floral element placeholder */}
+              <div className="flex justify-center lg:justify-start">
+                {/* Floral illustration would go here */}
+              </div>
             </div>
+          </div>
+
+          {/* Tagline at bottom - matching original */}
+          <div className="text-center pt-8 border-t border-cream-dark max-w-4xl mx-auto">
+            <p className="text-xl md:text-2xl italic font-heading text-taupe">
+              ~ weaving together food, herbs and lifestyle to understand health~
+            </p>
           </div>
         </div>
       </section>
