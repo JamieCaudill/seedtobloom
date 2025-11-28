@@ -1,4 +1,3 @@
-import Hero from '../components/common/Hero'
 import ServiceCard from '../components/common/ServiceCard'
 import TestimonialCard from '../components/common/TestimonialCard'
 import Button from '../components/common/Button'
@@ -10,17 +9,38 @@ function Home() {
 
   return (
     <div>
-      {/* Hero Section */}
-      <Hero
-        title="Seed to Bloom Nutrition"
-        subtitle="Weaving together food, herbs and lifestyle for holistic wellness"
-        image="/images/hero/home-hero.jpg"
-        cta={{
-          text: 'Book Free Discovery Call',
-          href: 'https://setmore.com/bookingpage/seedtobloomnutrition',
-        }}
-        minHeight="min-h-[500px] md:min-h-[600px]"
-      />
+      {/* Hero Section - Image Left, Content Right */}
+      <section className="bg-cream-light py-12 md:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            {/* Image */}
+            <div className="order-2 lg:order-1">
+              <img
+                src="/images/hero/home-hero.jpg"
+                alt="Isobel Spence in the garden"
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+
+            {/* Content */}
+            <div className="order-1 lg:order-2 text-center lg:text-left">
+              <h2 className="text-4xl md:text-5xl font-heading italic text-brown mb-6">
+                Holistic Nutritional Therapist
+              </h2>
+              <p className="text-xl md:text-2xl italic font-heading text-taupe mb-8">
+                ~weaving together food, herbs and lifestyle to understand health~
+              </p>
+              <Button
+                href="https://setmore.com/bookingpage/seedtobloomnutrition"
+                variant="primary"
+                size="lg"
+              >
+                Book Free Discovery Call
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Introduction Section */}
       <section className="section-container">

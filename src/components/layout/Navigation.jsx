@@ -14,28 +14,26 @@ function Navigation() {
   const closeMenu = () => setIsOpen(false)
 
   return (
-    <nav className="sticky top-0 z-50 bg-cream-light shadow-sm">
+    <nav className="bg-cream-light border-b border-cream-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo/Brand */}
-          <Link
-            to="/"
-            className="text-xl md:text-2xl font-heading font-semibold text-brown hover:text-brown-dark transition-colors italic"
-            onClick={closeMenu}
-          >
-            Seed to Bloom Nutrition
-          </Link>
+        <div className="flex justify-between items-center h-14">
+          {/* Tagline - centered on desktop, hidden on mobile */}
+          <div className="hidden lg:block flex-1 text-center">
+            <p className="text-sm italic font-heading text-taupe">
+              ~weaving together food, herbs and lifestyle~
+            </p>
+          </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center justify-center space-x-8 flex-1">
             {navigationLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
                 className={clsx(
-                  'font-body text-base font-medium transition-colors',
+                  'font-body text-sm font-normal transition-colors',
                   isActive(link.path)
-                    ? 'text-brown border-b-2 border-brown'
+                    ? 'text-brown'
                     : 'text-taupe hover:text-brown'
                 )}
               >
@@ -44,14 +42,22 @@ function Navigation() {
             ))}
           </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            onClick={toggleMenu}
-            className="lg:hidden p-2 rounded-md text-brown hover:bg-cream transition-colors"
-            aria-label="Toggle menu"
-          >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          {/* Spacer for alignment */}
+          <div className="hidden lg:block flex-1"></div>
+
+          {/* Mobile tagline and menu */}
+          <div className="lg:hidden w-full flex justify-between items-center">
+            <p className="text-xs italic font-heading text-taupe">
+              ~weaving together food, herbs and lifestyle~
+            </p>
+            <button
+              onClick={toggleMenu}
+              className="p-2 rounded-md text-brown hover:bg-cream transition-colors"
+              aria-label="Toggle menu"
+            >
+              {isOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Navigation */}
