@@ -16,7 +16,7 @@ function Home() {
             {/* Image */}
             <div className="order-2 lg:order-1">
               <img
-                src="/images/hero/home-hero.jpg"
+                src="/images/about/5a4e070aa944357cca7479ecd5bfbeb9.jpg"
                 alt="Isobel Spence in the garden"
                 className="rounded-lg shadow-lg w-full"
               />

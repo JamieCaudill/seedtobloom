@@ -8,7 +8,7 @@ function About() {
       <Hero
         title="Meet Isobel"
         subtitle="Holistic Nutritional Therapist"
-        image="/images/about/isobel-portrait.jpg"
+        image="/images/about/57426eafd67cc71777bd338a06cb9abc.jpg"
         minHeight="min-h-[400px]"
       />
 
@@ -18,7 +18,7 @@ function About() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-12">
             <div>
               <img
-                src="/images/about/isobel-portrait.jpg"
+                src="/images/about/57426eafd67cc71777bd338a06cb9abc.jpg"
                 alt="Isobel Spence"
                 className="rounded-lg shadow-lg w-full"
               />
