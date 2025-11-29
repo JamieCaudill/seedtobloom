@@ -27,9 +27,13 @@ function Home() {
               <h2 className="text-4xl md:text-5xl font-heading italic text-taupe font-light">
                 Holistic Nutritional Therapist
               </h2>
-              {/* Optional decorative floral element placeholder */}
+              {/* Decorative floral graphic */}
               <div className="flex justify-center lg:justify-start">
-                {/* Floral illustration would go here */}
+                <img
+                  src="/images/about/6c51c392-0b4b-4feb-8bbf-6e0014a18f06.png"
+                  alt="Decorative floral illustration"
+                  className="w-48 md:w-64 opacity-80"
+                />
               </div>
             </div>
           </div>

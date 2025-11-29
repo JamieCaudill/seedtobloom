@@ -8,7 +8,7 @@ function About() {
       <Hero
         title="Meet Isobel"
         subtitle="Holistic Nutritional Therapist"
-        image="/images/about/57426eafd67cc71777bd338a06cb9abc.jpg"
+        image="/images/about/d818175b2014f41e7383baa3c28bb048.jpg"
         minHeight="min-h-[400px]"
       />
 
