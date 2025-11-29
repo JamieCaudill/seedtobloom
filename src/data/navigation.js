@@ -1,5 +1,5 @@
 export const navigationLinks = [
-  { path: '/', label: 'Home' },
+  { path: '/home', label: 'Home' },
   { path: '/about', label: 'About' },
   { path: '/consultations', label: 'Consultations' },
   { path: '/courses', label: 'Courses' },

@@ -1,5 +1,6 @@
 import { createBrowserRouter } from 'react-router-dom'
 import Layout from './components/layout/Layout'
+import Landing from './pages/Landing'
 import Home from './pages/Home'
 import About from './pages/About'
 import Consultations from './pages/Consultations'
@@ -10,10 +11,14 @@ import Contact from './pages/Contact'
 export const router = createBrowserRouter([
   {
     path: '/',
+    element: <Landing />,
+  },
+  {
+    path: '/',
     element: <Layout />,
     children: [
       {
-        index: true,
+        path: 'home',
         element: <Home />,
       },
       {

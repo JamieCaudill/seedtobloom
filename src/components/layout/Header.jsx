@@ -57,7 +57,7 @@ function Header() {
 
         {/* Main Branding - Centered */}
         <div className="flex flex-col items-center py-8 md:py-12">
-          <Link to="/" className="text-center">
+          <Link to="/home" className="text-center">
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-normal italic text-brown mb-2">
               Isobel Spence
             </h1>
