@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion'
 import ServiceCard from '../components/common/ServiceCard'
 import TestimonialCard from '../components/common/TestimonialCard'
 import Button from '../components/common/Button'
@@ -8,7 +9,11 @@ function Home() {
   const featuredServices = consultationPackages.slice(0, 3)
 
   return (
-    <div>
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.5 }}
+    >
       {/* Hero Section - Image Left, Content Right */}
       <section className="bg-cream-light py-12 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -125,7 +130,7 @@ function Home() {
           </Button>
         </div>
       </section>
-    </div>
+    </motion.div>
   )
 }
 
