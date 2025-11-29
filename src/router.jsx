@@ -7,6 +7,7 @@ import Consultations from './pages/Consultations'
 import Courses from './pages/Courses'
 import PrivateCook from './pages/PrivateCook'
 import Contact from './pages/Contact'
+import Nourish from './pages/Nourish'
 
 export const router = createBrowserRouter([
   {
@@ -40,6 +41,10 @@ export const router = createBrowserRouter([
       {
         path: 'contact',
         element: <Contact />,
+      },
+      {
+        path: 'nourish',
+        element: <Nourish />,
       },
     ],
   },

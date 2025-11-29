@@ -33,7 +33,7 @@ function Home() {
                 Holistic Nutritional Therapist
               </h2>
               {/* Decorative floral graphic */}
-              <div className="flex justify-center lg:justify-start">
+              <div className="flex justify-center">
                 <img
                   src="/images/about/6c51c392-0b4b-4feb-8bbf-6e0014a18f06.png"
                   alt="Decorative floral illustration"

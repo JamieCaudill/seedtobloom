@@ -14,26 +14,15 @@ function Courses() {
         minHeight="min-h-[400px]"
       />
 
-      {isCourseComingSoon ? (
+      {!isCourseComingSoon ? (
         /* Coming Soon Section */
         <section className="section-container">
           <div className="max-w-3xl mx-auto text-center">
             <div className="bg-cream rounded-lg p-12">
-              <h2 className="mb-6">Courses Coming Soon</h2>
-              <p className="text-lg leading-relaxed mb-6">
-                I'm currently developing educational courses and workshops to help you
-                deepen your understanding of holistic nutrition and take charge of your
-                own health journey.
-              </p>
-              <p className="text-lg leading-relaxed mb-8">
-                Topics will include foundations of holistic nutrition, herbal medicine,
-                gut health, hormonal balance, and more.
-              </p>
-              <p className="font-semibold text-brown mb-6">
-                Interested in being notified when courses launch?
-              </p>
-              <Button to="/contact" variant="primary">
-                Get in Touch
+              <h2 className="mb-6">Nourish</h2>
+        
+              <Button to="/nourish" variant="primary">
+                View Details
               </Button>
             </div>
           </div>

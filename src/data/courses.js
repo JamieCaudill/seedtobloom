@@ -3,8 +3,8 @@
 
 export const courses = [
   {
-    id: 'foundations-of-nutrition',
-    title: 'Foundations of Holistic Nutrition',
+    id: 'nourish',
+    title: 'Nourish: A Winter Wellness Retreat',
     description: 'Learn the fundamentals of holistic nutrition and how to nourish your body naturally.',
     duration: '8 weeks',
     format: 'Online',
