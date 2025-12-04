@@ -28,7 +28,7 @@ function Header() {
           {/* Navigation and Instagram - right side */}
           <div className="flex items-center space-x-6">
             <nav className="hidden md:flex items-center space-x-6">
-              {navigationLinks.map((link) => (
+              {navigationLinks.filter(link => !link.hidden).map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}

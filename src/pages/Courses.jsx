@@ -1,4 +1,4 @@
-import Hero from '../components/common/Hero'
+import { Link } from 'react-router-dom'
 import ServiceCard from '../components/common/ServiceCard'
 import Button from '../components/common/Button'
 import { courses, isCourseComingSoon } from '../data/courses'
@@ -6,25 +6,37 @@ import { courses, isCourseComingSoon } from '../data/courses'
 function Courses() {
   return (
     <div>
-      {/* Hero Section */}
-      <Hero
-        title="Courses & Workshops"
-        subtitle="Learn to nourish yourself through holistic nutrition education"
-        image="/images/hero/courses-hero.jpg"
-        minHeight="min-h-[400px]"
-      />
+      {/* Header Section */}
+      <section className="py-6 md:py-6 bg-cream-light">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="text-4xl md:text-5xl font-heading italic text-brown mb-4">
+            Courses & Workshops
+          </h1>
+        </div>
+      </section>
 
       {!isCourseComingSoon ? (
-        /* Coming Soon Section */
+        /* Nourish Course Section */
         <section className="section-container">
-          <div className="max-w-3xl mx-auto text-center">
-            <div className="bg-cream rounded-lg p-12">
-              <h2 className="mb-6">Nourish</h2>
-        
-              <Button to="/nourish" variant="primary">
-                View Details
-              </Button>
-            </div>
+          <div className="flex justify-center items-center">
+            <Link
+              to="/nourish"
+              className="relative rounded-lg p-16 md:p-24 text-center hover:shadow-xl transition-shadow duration-300 cursor-pointer block overflow-hidden min-w-[300px] md:min-w-[500px]"
+              style={{
+                backgroundImage: 'url(/images/about/mountains.jpg)',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+              }}
+            >
+              <div className="absolute inset-0 bg-brown/40"></div>
+              <div className="relative z-10">
+                <h2 className="mb-4 font-heading italic text-cream text-4xl md:text-5xl">Nourish</h2>
+                <p className="text-cream mb-8 text-lg md:text-xl">A Winter Wellness Retreat</p>
+                <span className="inline-flex items-center justify-center rounded-md font-body font-semibold transition-all duration-300 bg-cream text-brown hover:bg-cream-light px-8 py-4 text-lg">
+                  View Details
+                </span>
+              </div>
+            </Link>
           </div>
         </section>
       ) : (
@@ -94,32 +106,7 @@ function Courses() {
         </>
       )}
 
-      {/* CTA Section */}
-      <section className="section-container">
-        <div className="max-w-3xl mx-auto text-center bg-brown text-cream rounded-lg p-12">
-          <h3 className="text-cream mb-4">Prefer One-on-One Support?</h3>
-          <p className="text-cream-light text-lg mb-6">
-            If you're looking for personalized guidance, check out my consultation
-            packages or book a discovery call to discuss your needs.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              to="/consultations"
-              variant="outline"
-              className="border-cream text-cream hover:bg-cream hover:text-brown"
-            >
-              View Consultations
-            </Button>
-            <Button
-              href="https://setmore.com/bookingpage/seedtobloomnutrition"
-              variant="outline"
-              className="border-cream text-cream hover:bg-cream hover:text-brown"
-            >
-              Book Discovery Call
-            </Button>
-          </div>
-        </div>
-      </section>
+    
     </div>
   )
 }

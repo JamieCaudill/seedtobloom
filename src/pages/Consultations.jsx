@@ -1,125 +1,132 @@
-import Hero from '../components/common/Hero'
-import ServiceCard from '../components/common/ServiceCard'
-import { consultationPackages } from '../data/services'
+import Button from '../components/common/Button'
 
 function Consultations() {
   return (
-    <div>
-      {/* Hero Section */}
-      <Hero
-        title="Consultations"
-        subtitle="Personalized nutrition therapy to support your unique health journey"
-        image="/images/hero/consultations-hero.jpg"
-        minHeight="min-h-[400px]"
-      />
-
-      {/* Introduction */}
-      <section className="section-container">
-        <div className="max-w-3xl mx-auto text-center mb-12">
-          <h2 className="mb-6">How I Work</h2>
-          <p className="text-lg leading-relaxed mb-4">
-            My consultations take a comprehensive, personalized approach to your health.
-            I take time to understand your unique health history, current concerns, and
-            wellness goals.
+    <div className="bg-cream-light">
+      {/* Header Section */}
+      <section className="py-16 md:py-24">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="text-5xl md:text-6xl font-heading italic text-brown mb-6">
+            Consultations
+          </h1>
+          <p className="text-lg text-taupe mb-8">
+            The Digital Clinic
           </p>
-          <p className="text-lg leading-relaxed">
-            Together, we'll develop a practical nutrition and lifestyle plan that fits
-            into your life and supports your body's natural healing processes.
+          <p className="text-taupe">
+            Monday - Sunday, 11am - 3pm GMT
           </p>
-        </div>
-
-        {/* What to Expect */}
-        <div className="bg-cream rounded-lg p-8 max-w-4xl mx-auto mb-16">
-          <h3 className="mb-6 text-center">What to Expect</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div>
-              <h4 className="text-lg font-semibold text-brown mb-3">Initial Consultation</h4>
-              <ul className="space-y-2 text-taupe">
-                <li>• Comprehensive health history review</li>
-                <li>• Current diet and lifestyle assessment</li>
-                <li>• Goal setting and priorities</li>
-                <li>• Personalized nutrition plan</li>
-                <li>• Supplement recommendations (if needed)</li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-semibold text-brown mb-3">Follow-Up Sessions</h4>
-              <ul className="space-y-2 text-taupe">
-                <li>• Progress review and adjustments</li>
-                <li>• Troubleshooting challenges</li>
-                <li>• Ongoing support and guidance</li>
-                <li>• Plan refinements</li>
-                <li>• Q&A and education</li>
-              </ul>
-            </div>
-          </div>
+          <p className="text-taupe mb-8">
+            Sessions offered digitally via Teams
+          </p>
+          <Button
+            href="https://seedtobloom.setmore.com"
+            variant="primary"
+          >
+            Book Free Discovery Call
+          </Button>
         </div>
       </section>
 
-      {/* Packages */}
-      <section className="bg-cream-light py-16">
-        <div className="section-container">
-          <div className="text-center mb-12">
-            <h2 className="mb-4">Consultation Packages</h2>
-            <p className="text-lg text-taupe max-w-2xl mx-auto">
-              Choose the level of support that's right for you. All packages include
-              personalized nutrition plans and email support.
-            </p>
-          </div>
+      {/* Consultation Packages */}
+      <section className="py-12 md:py-16">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Initial Consultation */}
+            <div className="bg-white rounded-lg shadow-sm p-8">
+              <div className="text-center mb-6">
+                <h2 className="text-2xl md:text-3xl font-heading italic text-brown mb-2">
+                  Initial 1:1 Consultation
+                </h2>
+                <p className="text-3xl font-heading text-brown">£150</p>
+              </div>
+              <p className="text-taupe leading-relaxed text-center">
+                The initial consultation is primarily listening and information gathering. This is a deep dive into your symptoms, diet, lifestyle, habits, family and medical history, stress levels, environment, relationships, and emotional wellbeing. You will then receive a detailed personalized plan, including health analysis, nutritional guidance, herbal support, supplementation, and lifestyle practices.
+              </p>
+            </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {consultationPackages.map((pkg) => (
-              <ServiceCard key={pkg.id} {...pkg} />
-            ))}
+            {/* Follow-ups */}
+            <div className="bg-white rounded-lg shadow-sm p-8">
+              <div className="text-center mb-6">
+                <h2 className="text-2xl md:text-3xl font-heading italic text-brown mb-2">
+                  Follow-ups
+                </h2>
+                <p className="text-3xl font-heading text-brown">£80</p>
+                <p className="text-taupe">45 minutes</p>
+              </div>
+              <p className="text-taupe leading-relaxed text-center">
+                Follow-up sessions are an opportunity to review progress, discuss symptom changes, and adjust protocols as your body responds.
+              </p>
+            </div>
+
+            {/* 3-Month Package */}
+            <div className="bg-white rounded-lg shadow-sm p-8">
+              <div className="text-center mb-6">
+                <h2 className="text-2xl md:text-3xl font-heading italic text-brown mb-2">
+                  3-Month Package
+                </h2>
+                <p className="text-3xl font-heading text-brown">£450</p>
+              </div>
+              <div className="text-center text-taupe leading-relaxed">
+                <p className="mb-4">Includes:</p>
+                <ul className="space-y-2">
+                  <li>Initial consultation (75 minutes)</li>
+                  <li>Two follow-up consultations (45 minutes each)</li>
+                  <li>Weekly email/WhatsApp check-ins</li>
+                  <li>Personalized recipes, meal ideas, and lifestyle resources</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* 6-Month Package */}
+            <div className="bg-white rounded-lg shadow-sm p-8">
+              <div className="text-center mb-6">
+                <h2 className="text-2xl md:text-3xl font-heading italic text-brown mb-2">
+                  6-Month Package
+                </h2>
+                <p className="text-3xl font-heading text-brown">£850</p>
+              </div>
+              <div className="text-center text-taupe leading-relaxed">
+                <p className="mb-4">Includes:</p>
+                <ul className="space-y-2">
+                  <li>Initial consultation (75 minutes)</li>
+                  <li>Five follow-up consultations (45 minutes each)</li>
+                  <li>Ongoing weekly support between sessions</li>
+                  <li>Personalized meal plans, recipes, and lifestyle practices</li>
+                  <li>Deeper accountability with adaptive pacing</li>
+                </ul>
+              </div>
+            </div>
           </div>
 
           <div className="mt-12 text-center">
-            <p className="text-taupe mb-4">
-              Not sure which package is right for you?
-            </p>
-            <a
-              href="https://setmore.com/bookingpage/seedtobloomnutrition"
-              className="inline-block bg-brown text-cream px-6 py-3 rounded-md hover:bg-brown-dark transition-colors font-semibold"
+            <Button
+              href="https://seedtobloom.setmore.com"
+              variant="primary"
+              size="lg"
             >
-              Book a Free Discovery Call
-            </a>
+              Book Now
+            </Button>
           </div>
         </div>
       </section>
 
-      {/* Conditions Supported */}
-      <section className="section-container">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="mb-8 text-center">Conditions I Support</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div>
-              <h4 className="text-lg font-semibold text-brown mb-3">Digestive Health</h4>
-              <ul className="space-y-2 text-taupe">
-                <li>• IBS and bloating</li>
-                <li>• Food sensitivities</li>
-                <li>• Gut inflammation</li>
-                <li>• Reflux and indigestion</li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-semibold text-brown mb-3">Hormonal Balance</h4>
-              <ul className="space-y-2 text-taupe">
-                <li>• PMS and period problems</li>
-                <li>• Perimenopause support</li>
-                <li>• PCOS</li>
-                <li>• Thyroid health</li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="text-lg font-semibold text-brown mb-3">Energy & Wellbeing</h4>
-              <ul className="space-y-2 text-taupe">
-                <li>• Chronic fatigue</li>
-                <li>• Stress management</li>
-                <li>• Sleep issues</li>
-                <li>• General wellbeing</li>
-              </ul>
-            </div>
-          </div>
+      {/* CTA Section */}
+      <section className="py-16 md:py-24 bg-brown text-cream">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl md:text-4xl font-heading italic text-cream mb-6">
+            Ready to Begin?
+          </h2>
+          <p className="text-xl text-cream-light mb-8">
+            Book a free discovery call to discuss your health goals and see if we're a good fit.
+          </p>
+          <Button
+            href="https://seedtobloom.setmore.com"
+            variant="outline"
+            className="border-cream text-cream hover:bg-cream hover:text-brown"
+            size="lg"
+          >
+            Book Free Discovery Call
+          </Button>
         </div>
       </section>
     </div>

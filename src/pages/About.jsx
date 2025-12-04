@@ -4,13 +4,7 @@ import Button from '../components/common/Button'
 function About() {
   return (
     <div>
-      {/* Hero Section */}
-      <Hero
-        title="Meet Isobel"
-        subtitle="Holistic Nutritional Therapist"
-        image="/images/about/d818175b2014f41e7383baa3c28bb048.jpg"
-        minHeight="min-h-[400px]"
-      />
+      
 
       {/* Biography Section */}
       <section className="section-container">
@@ -24,87 +18,33 @@ function About() {
               />
             </div>
             <div>
-              <h2 className="mb-6">My Journey</h2>
-              <p className="mb-4">
-                Welcome! I'm Isobel Spence, a holistic nutritional therapist passionate
-                about helping people discover the transformative power of whole foods,
-                herbal medicine, and mindful lifestyle choices.
+              <h2 className="mb-6 font-heading italic">Hello, I'm Isobel</h2>
+              <p className="text-lg text-taupe mb-4">
+                Holistic Nutritional Therapist and founder of Seed To Bloom
               </p>
               <p className="mb-4">
-                My journey into holistic health began with my own health challenges,
-                which led me to explore how nutrition and lifestyle could support the
-                body's natural healing processes. This personal experience inspired me
-                to train as a nutritional therapist so I could help others on their
-                wellness journeys.
+                I am a registered Nutritional Therapist with several years of experience in herbal medicine. Alongside my training as a Yoga Teacher and background in alternative healing practices, my work weaves together nutrition, lifestyle and herbs to support the whole person - not just the symptoms.
               </p>
               <p>
-                I believe that true health comes from addressing the root causes of
-                imbalance, not just treating symptoms. My approach weaves together
-                evidence-based nutrition, traditional herbal wisdom, and practical
-                lifestyle strategies tailored to your unique needs.
+                Through 1:1 consultations, we look beneath the surface to understand what's driving imbalance and co-create a personalised plan to support energy, digestion, hormonal health and nervous system regulation.
               </p>
             </div>
           </div>
 
           {/* Philosophy */}
           <div className="bg-cream rounded-lg p-8 mb-12">
-            <h3 className="mb-4 text-center">My Philosophy</h3>
             <p className="text-center text-lg leading-relaxed italic">
-              "I believe in the body's innate wisdom and healing capacity. By providing
-              it with the right nourishment, support, and care, we can unlock vibrant
-              health and vitality. My role is to guide you in discovering what works
-              best for your unique body and life."
+              My practice offers a space for deep listening, gentle transformation and sustainable nourishment, helping you feel more grounded, balanced and at home in your body.
             </p>
           </div>
 
           {/* Qualifications */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-            <div>
-              <h3 className="mb-6">Qualifications & Training</h3>
-              <ul className="space-y-3">
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Diploma in Nutritional Therapy</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Certificate in Herbal Medicine</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Member of professional nutrition association</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Continuing professional development in functional nutrition</span>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="mb-6">Areas of Focus</h3>
-              <ul className="space-y-3">
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Digestive health and gut healing</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Hormonal balance and women's health</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Energy and fatigue management</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Stress and nervous system support</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-brown mr-2">•</span>
-                  <span>Whole food nutrition and herbal medicine</span>
-                </li>
-              </ul>
+          <div className="mb-12">
+            <h3 className="mb-6 text-center">Qualifications</h3>
+            <div className="max-w-2xl mx-auto">
+              <p className="text-center text-taupe">
+                I hold a Nutritional Therapist (NTDip) certification with The School of Health and I am registered with The Federation of Nutritional Therapy Practitioners. I have several years experience working with Herbs and practising Herbalists. I am a qualified yoga teacher.
+              </p>
             </div>
           </div>
 
@@ -117,7 +57,7 @@ function About() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
-                href="https://setmore.com/bookingpage/seedtobloomnutrition"
+                href="https://seedtobloom.setmore.com"
                 variant="primary"
               >
                 Book Discovery Call

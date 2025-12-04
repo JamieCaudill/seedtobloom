@@ -1,12 +1,9 @@
 import { motion } from 'framer-motion'
-import ServiceCard from '../components/common/ServiceCard'
 import TestimonialCard from '../components/common/TestimonialCard'
 import Button from '../components/common/Button'
-import { consultationPackages } from '../data/services'
 import { testimonials } from '../data/testimonials'
 
 function Home() {
-  const featuredServices = consultationPackages.slice(0, 3)
 
   return (
     <motion.div
@@ -66,34 +63,9 @@ function Home() {
             want to optimize your wellbeing, I'm here to guide you on your journey from
             seed to bloom.
           </p>
-          <Button to="/about" variant="outline">
-            Learn More About Me
+          <Button to="/consultations" variant="outline">
+            View Services
           </Button>
-        </div>
-      </section>
-
-      {/* Services Overview */}
-      <section className="bg-cream py-16">
-        <div className="section-container">
-          <div className="text-center mb-12">
-            <h2 className="mb-4">How I Can Help</h2>
-            <p className="text-lg text-taupe max-w-2xl mx-auto">
-              From one-on-one consultations to comprehensive support packages,
-              find the right approach for your wellness journey.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
-            {featuredServices.map((service) => (
-              <ServiceCard key={service.id} {...service} />
-            ))}
-          </div>
-
-          <div className="text-center">
-            <Button to="/consultations" variant="primary">
-              View All Services
-            </Button>
-          </div>
         </div>
       </section>
 
@@ -107,7 +79,7 @@ function Home() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {testimonials.slice(0, 4).map((testimonial) => (
+          {testimonials.map((testimonial) => (
             <TestimonialCard key={testimonial.id} {...testimonial} />
           ))}
         </div>
@@ -122,7 +94,7 @@ function Home() {
             holistic nutrition can support you.
           </p>
           <Button
-            href="https://setmore.com/bookingpage/seedtobloomnutrition"
+            href="https://seedtobloom.setmore.com"
             variant="outline"
             className="border-cream text-cream hover:bg-cream hover:text-brown"
           >

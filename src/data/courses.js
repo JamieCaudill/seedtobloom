@@ -8,32 +8,16 @@ export const courses = [
     description: 'Learn the fundamentals of holistic nutrition and how to nourish your body naturally.',
     duration: '8 weeks',
     format: 'Online',
-    price: 'Coming Soon',
-    status: 'coming-soon',
+    price: '£120 - £180',
+    status: 'available',
     features: [
       'Weekly live sessions',
       'Recipe guides and meal plans',
       'Access to private community',
       'Lifetime access to materials',
     ],
-    bookingUrl: null,
-  },
-  {
-    id: 'herbal-medicine',
-    title: 'Introduction to Herbal Medicine',
-    description: 'Discover the power of herbs for health and wellness in everyday life.',
-    duration: '6 weeks',
-    format: 'Online',
-    price: 'Coming Soon',
-    status: 'coming-soon',
-    features: [
-      'Herb identification and uses',
-      'DIY herbal preparations',
-      'Safety and contraindications',
-      'Practical applications',
-    ],
-    bookingUrl: null,
-  },
+    bookingUrl: '/nourish',
+  }
 ]
 
 export const isCourseComingSoon = courses.every(course => course.status === 'coming-soon')

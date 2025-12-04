@@ -1,33 +1,18 @@
 // Testimonials data
-// Note: Update with actual testimonials from the website
 
 export const testimonials = [
   {
     id: 1,
-    quote: "Isobel's holistic approach has completely transformed my relationship with food. Her guidance has been invaluable in addressing my health concerns.",
-    author: "Sarah M.",
-    location: "Edinburgh",
-    image: null, // Add image path if available
+    quote: "I spent many years trying to cure my food sensitivities and other issues on my own, but eventually I hit a wall. Working with Isobel has been just what I needed to break through it. I love that her methods are food-and-wellness based rather than supplement-based and that she will meet people at whatever point they are at in their quest for health. Thanks to her training and expertise, my health has definitely improved, and she's kind and caring, making her not only a great nutritional therapist, but also a joy to work with.",
+    author: "D.W",
+    location: null,
+    image: null,
   },
   {
     id: 2,
-    quote: "Working with Isobel has been life-changing. She truly understands how to weave together nutrition, herbs, and lifestyle in a way that makes sense for real life.",
-    author: "James T.",
-    location: "Glasgow",
-    image: null,
-  },
-  {
-    id: 3,
-    quote: "I've tried many approaches to improving my health, but Isobel's personalized plan has been the only one that's worked long-term. Highly recommended!",
-    author: "Emma L.",
-    location: "Aberdeen",
-    image: null,
-  },
-  {
-    id: 4,
-    quote: "The private cook service is amazing! Isobel prepares delicious, nourishing meals that fit perfectly with my health goals.",
-    author: "Michael R.",
-    location: "Edinburgh",
+    quote: "Isobel has been incredible - she helped me resolve my digestive issues so quickly and supported me in feeling my absolute best.",
+    author: "W.B",
+    location: null,
     image: null,
   },
 ]

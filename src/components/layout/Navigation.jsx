@@ -35,7 +35,7 @@ function Navigation() {
           {isOpen && (
             <div className="py-4 border-t border-cream-dark">
               <div className="flex flex-col space-y-4">
-                {navigationLinks.map((link) => (
+                {navigationLinks.filter(link => !link.hidden).map((link) => (
                   <Link
                     key={link.path}
                     to={link.path}

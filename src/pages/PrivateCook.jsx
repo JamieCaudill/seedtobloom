@@ -11,7 +11,7 @@ function PrivateCook() {
       <Hero
         title="Private Cook Services"
         subtitle="Nourishing, wholesome meals prepared in your home"
-        image="/images/hero/private-cook-hero.jpg"
+        image="/images/about/d818175b2014f41e7383baa3c28bb048.jpg"
         minHeight="min-h-[400px]"
       />
 
