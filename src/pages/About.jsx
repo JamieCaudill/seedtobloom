@@ -10,11 +10,11 @@ function About() {
       <section className="section-container">
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-12">
-            <div>
+            <div className="rounded-lg shadow-lg overflow-hidden">
               <img
                 src="/images/about/57426eafd67cc71777bd338a06cb9abc.jpg"
                 alt="Isobel Spence"
-                className="rounded-lg shadow-lg w-full"
+                className="w-full -mt-[70px]"
               />
             </div>
             <div>
@@ -63,7 +63,7 @@ function About() {
                 Book Discovery Call
               </Button>
               <Button to="/consultations" variant="outline">
-                View Services
+                Work Together
               </Button>
             </div>
           </div>

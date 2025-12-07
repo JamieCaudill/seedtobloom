@@ -21,7 +21,7 @@ function PrivateCook() {
           <h2 className="mb-6">Holistic Nutrition, Delivered</h2>
           <p className="text-lg leading-relaxed mb-4">
             Bring the principles of holistic nutrition into your daily life with
-            personalized private cook services. I prepare fresh, nourishing meals
+            personalised private cook services. I prepare fresh, nourishing meals
             tailored to your dietary needs and health goals.
           </p>
           <p className="text-lg leading-relaxed">
@@ -141,7 +141,7 @@ function PrivateCook() {
           <h2 className="text-cream mb-6">Interested in Private Cook Services?</h2>
           <p className="text-xl text-cream-light mb-8 max-w-2xl mx-auto">
             Pricing varies based on your needs, location, and frequency of service.
-            Get in touch for a personalized quote and to discuss your requirements.
+            Get in touch for a personalised quote and to discuss your requirements.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button

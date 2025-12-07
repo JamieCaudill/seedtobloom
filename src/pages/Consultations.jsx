@@ -1,17 +1,20 @@
+import Hero from '../components/common/Hero'
 import Button from '../components/common/Button'
 
 function Consultations() {
   return (
     <div className="bg-cream-light">
-      {/* Header Section */}
-      <section className="py-16 md:py-24">
+      {/* Hero Section with flower image */}
+      <Hero
+        title="Consultations"
+        subtitle="The Digital Clinic"
+        image="/images/about/d818175b2014f41e7383baa3c28bb048.jpg"
+        minHeight="min-h-[400px]"
+      />
+
+      {/* Info Section */}
+      <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-5xl md:text-6xl font-heading italic text-brown mb-6">
-            Consultations
-          </h1>
-          <p className="text-lg text-taupe mb-8">
-            The Digital Clinic
-          </p>
           <p className="text-taupe">
             Monday - Sunday, 11am - 3pm GMT
           </p>
@@ -40,7 +43,7 @@ function Consultations() {
                 <p className="text-3xl font-heading text-brown">£150</p>
               </div>
               <p className="text-taupe leading-relaxed text-center">
-                The initial consultation is primarily listening and information gathering. This is a deep dive into your symptoms, diet, lifestyle, habits, family and medical history, stress levels, environment, relationships, and emotional wellbeing. You will then receive a detailed personalized plan, including health analysis, nutritional guidance, herbal support, supplementation, and lifestyle practices.
+                The initial consultation is primarily listening and information gathering. This is a deep dive into your symptoms, diet, lifestyle, habits, family and medical history, stress levels, environment, relationships, and emotional wellbeing. You will then receive a detailed personalised plan, including health analysis, nutritional guidance, herbal support, supplementation, and lifestyle practices.
               </p>
             </div>
 
@@ -72,7 +75,7 @@ function Consultations() {
                   <li>Initial consultation (75 minutes)</li>
                   <li>Two follow-up consultations (45 minutes each)</li>
                   <li>Weekly email/WhatsApp check-ins</li>
-                  <li>Personalized recipes, meal ideas, and lifestyle resources</li>
+                  <li>Personalised recipes, meal ideas, and lifestyle resources</li>
                 </ul>
               </div>
             </div>
@@ -91,7 +94,7 @@ function Consultations() {
                   <li>Initial consultation (75 minutes)</li>
                   <li>Five follow-up consultations (45 minutes each)</li>
                   <li>Ongoing weekly support between sessions</li>
-                  <li>Personalized meal plans, recipes, and lifestyle practices</li>
+                  <li>Personalised meal plans, recipes, and lifestyle practices</li>
                   <li>Deeper accountability with adaptive pacing</li>
                 </ul>
               </div>

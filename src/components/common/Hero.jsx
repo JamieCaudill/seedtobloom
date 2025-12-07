@@ -9,6 +9,7 @@ function Hero({
   overlay = true,
   minHeight = 'min-h-[400px] md:min-h-[500px]',
   className,
+  contentPosition = 'center',
 }) {
   return (
     <div className={clsx('relative', minHeight, className)}>
@@ -27,7 +28,11 @@ function Hero({
       )}
 
       {/* Content */}
-      <div className="relative z-10 flex items-center justify-center h-full">
+      <div className={clsx(
+        'absolute inset-0 z-10 flex justify-center',
+        contentPosition === 'center' && 'items-center',
+        contentPosition === 'bottom' && 'items-end pb-12'
+      )}>
         <div className="text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
           {title && (
             <h1

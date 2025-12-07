@@ -9,7 +9,7 @@ export const consultationPackages = [
     priceUSD: '$200',
     description: 'A deep dive into your symptoms, diet, lifestyle, habits, family and medical history, stress levels, environment, relationships, and emotional wellbeing.',
     features: [
-      'Detailed personalized plan',
+      'Detailed personalised plan',
       'Health analysis',
       'Nutritional guidance',
       'Herbal support',
@@ -39,12 +39,12 @@ export const consultationPackages = [
     duration: '3 sessions',
     price: '£450',
     priceUSD: '$590',
-    description: 'Comprehensive support over three months with regular check-ins and personalized resources.',
+    description: 'Comprehensive support over three months with regular check-ins and personalised resources.',
     features: [
       'Initial consultation (75 min)',
       'Two follow-up consultations (45 min each)',
       'Weekly email/WhatsApp check-ins',
-      'Personalized recipes and meal ideas',
+      'Personalised recipes and meal ideas',
       'Lifestyle resources',
     ],
     bookingUrl: 'https://seedtobloom.setmore.com',
@@ -60,7 +60,7 @@ export const consultationPackages = [
       'Initial consultation (75 min)',
       'Five follow-up consultations (45 min each)',
       'Ongoing weekly support between sessions',
-      'Personalized meal plans and recipes',
+      'Personalised meal plans and recipes',
       'Lifestyle practices',
       'Deeper accountability with adaptive pacing',
     ],
@@ -72,7 +72,7 @@ export const consultationPackages = [
 export const additionalServices = {
   privateCook: {
     title: 'Private Cook Services',
-    description: 'Personalized meal preparation services bringing holistic nutrition into your home.',
+    description: 'Personalised meal preparation services bringing holistic nutrition into your home.',
     features: [
       'Customized meal planning',
       'Fresh, wholesome ingredients',

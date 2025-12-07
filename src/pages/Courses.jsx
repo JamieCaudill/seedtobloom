@@ -23,7 +23,7 @@ function Courses() {
               to="/nourish"
               className="relative rounded-lg p-16 md:p-24 text-center hover:shadow-xl transition-shadow duration-300 cursor-pointer block overflow-hidden min-w-[300px] md:min-w-[500px]"
               style={{
-                backgroundImage: 'url(/images/about/mountains.jpg)',
+                backgroundImage: 'url(/images/about/nourish-berries.PNG)',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
               }}

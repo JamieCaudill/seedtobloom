@@ -76,18 +76,16 @@ function Nourish() {
   return (
     <div className="bg-cream-light">
       {/* Hero Section */}
-      <section className="py-16 md:py-24">
+      <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xl text-taupe mb-4">~</p>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading italic text-brown mb-2">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading italic text-brown mb-4">
             Nourish
           </h1>
-          <p className="text-xl text-taupe mb-8">~</p>
           <p className="text-2xl md:text-3xl font-heading italic text-taupe mb-4">
             A Winter Wellness Retreat
           </p>
           <p className="text-lg text-taupe">
-            (05/01/2025)
+            (05/01/2026 - 02/03/2026)
           </p>
         </div>
       </section>
@@ -96,13 +94,16 @@ function Nourish() {
       <section className="py-12 md:py-2">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-lg md:text-xl leading-relaxed text-taupe mb-6">
-            Join us for a cosy online Winter Wellness Retreat running from 5th January to 2nd March.
+            A gentle yet deeply informative three-month journey back to your natural rhythms.
           </p>
           <p className="text-lg md:text-xl leading-relaxed text-taupe mb-6">
-            Across five virtual sessions, we'll move through winter together as a supportive community, exploring deep yet accessible nutrition education, herbal wisdom, seasonal recipes, and gentle lifestyle practices to help you feel grounded, nourished, and restored.
+            Across five virtual sessions, we'll move through Winter together as a supportive community — exploring how to nourish your mind and body, understand your hormones, regulate your nervous system, and soften the pressure to "hustle" your way to health.
+          </p>
+          <p className="text-lg md:text-xl leading-relaxed text-taupe mb-6">
+            This is for you if you struggle with low mood or energy in Winter, find you're often run-down or getting sick, feel overwhelmed by the noise of wellness trends, or simply feel lost about what "healthy" truly means.
           </p>
           <p className="text-lg md:text-xl leading-relaxed text-taupe">
-            This retreat is an antidote to the typical New Year pressure — no dieting, no restriction, no "new year, new you." Instead, you'll learn how to work with winter's natural rhythms, boost immunity, support your hormones and mood, replenish your energy, and care for your body in a way that feels soft, sustainable, and truly nourishing.
+            What this is not: a New Year diet, fads, restriction or information overload — just grounded, holistic and sustainable support.
           </p>
         </div>
       </section>
@@ -117,23 +118,19 @@ function Nourish() {
           <ul className="space-y-6 text-taupe">
             <li className="flex items-start">
               <span className="text-brown mr-3 mt-1">•</span>
-              <span>5 x 90-minute virtual retreat sessions with grounding meditation, shared reflection, and an in-depth seasonal nutrition workshop</span>
+              <span>5 x 90 mins virtual retreat sessions with community check-ins, grounding meditation and an informative workshop on a different nutrition topic</span>
             </li>
             <li className="flex items-start">
               <span className="text-brown mr-3 mt-1">•</span>
-              <span>PDF guides with 3 nourishing recipes, 1 herbal focus, and a simple winter ritual to explore between sessions</span>
+              <span>A PDF with 3x recipes, 1x herbal focus and 1x gentle ritual to takeaway and incorporate following each session</span>
             </li>
             <li className="flex items-start">
               <span className="text-brown mr-3 mt-1">•</span>
-              <span>A supportive WhatsApp community to move through the season together, ask questions, and stay connected</span>
+              <span>A WhatsApp group space for support + questions</span>
             </li>
             <li className="flex items-start">
               <span className="text-brown mr-3 mt-1">•</span>
-              <span>Herbal, nutritional and lifestyle tools to support immunity, energy, hormones, mood and winter wellbeing</span>
-            </li>
-            <li className="flex items-start">
-              <span className="text-brown mr-3 mt-1">•</span>
-              <span>Soft, sustainable guidance that helps you honour the season rather than push against it</span>
+              <span>Deep knowledge, support and connection that expands beyond the retreat</span>
             </li>
           </ul>
 

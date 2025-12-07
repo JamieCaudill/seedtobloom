@@ -54,13 +54,13 @@ function Home() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="mb-6">Welcome</h2>
           <p className="text-lg leading-relaxed mb-4">
-            I'm Isobel Spence, a holistic nutritional therapist dedicated to helping you
-            achieve optimal health through personalized nutrition, herbal medicine, and
+            I'm Isobel, a holistic nutritional therapist dedicated to helping you
+            achieve optimal health through personalised nutrition, herbal medicine, and
             lifestyle support.
           </p>
           <p className="text-lg leading-relaxed mb-8">
             Whether you're dealing with digestive issues, hormonal imbalances, or simply
-            want to optimize your wellbeing, I'm here to guide you on your journey from
+            want to optimise your wellbeing, I'm here to guide you on your journey from
             seed to bloom.
           </p>
           <Button to="/consultations" variant="outline">
